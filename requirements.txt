@@ -1,0 +1,44 @@
+# Core Scientific Stack
+numpy>=1.23
+scipy>=1.10
+pandas>=2.0
+matplotlib>=3.7
+
+# GUI
+PyQt5>=5.15
+
+# 3D Visualization
+py3Dmol
+PyOpenGL>=3.1
+
+# Quantum Chemistry Engine (PySCF)
+pyscf>=2.4
+
+# Quantum Computing (Qiskit)
+qiskit>=0.45
+qiskit-nature>=0.7
+
+# Molecular Analysis & Converters
+rdkit
+ase
+openbabel-wheel
+
+# Computational Chemistry Tools
+qcelemental>=0.25
+qcengine>=0.28
+OptKing>=0.2
+
+# Optimization + Performance
+networkx>=3.0
+psutil>=5.9
+
+# File Readers & Helpers
+PyYAML>=6.0
+requests>=2.31
+
+# Visual / Documentation (optional but useful later)
+Pygments>=2.16
+reportlab>=3.5
+
+# ML support for future stages (Carbon capture ML models)
+pydantic>=2.0

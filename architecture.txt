@@ -1,0 +1,21 @@
+ChemSim/
+│
+├── core/
+│   └── molecule.py
+│
+├── molecules/
+│   └── basic_molecules.py
+│
+├── analysis/
+│   └── geometry.py
+│
+├── simulation/
+│   └── quantum.py
+│
+├── visualization/
+│   └── plotter_3d.py
+│
+├── gui/
+│   └── main_window.py
+│
+└── main.py
